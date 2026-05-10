@@ -1,16 +1,51 @@
-# React + Vite
+# Task Manager Client
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend de la aplicación de gestión de tareas, desarrollado con React + Vite.
 
-Currently, two official plugins are available:
+## 🛠️ Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React + Vite
+- React Router DOM
+- Axios
+- CSS Modules
+- Deploy: Vercel
 
-## React Compiler
+## 🚀 URL de producción
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+https://task-manager-client-ashy.vercel.app
+```
 
-## Expanding the ESLint configuration
+## 🔗 Backend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Repositorio: https://github.com/cristiangc92/task-manager-client  
+API en producción: https://task-manager-api-production-2fbf.up.railway.app
+
+## ⚙️ Correr en local
+
+1. Clonar el repositorio
+2. Instalar dependencias
+
+```bash
+npm install
+```
+
+3. Crear un archivo `.env` con la URL del backend:
+
+```
+VITE_API_URL=https://task-manager-api-production-2fbf.up.railway.app/api
+```
+
+4. Levantar el servidor
+
+```bash
+npm run dev
+```
+
+## 📱 Funcionalidades
+
+- Registro e inicio de sesión con JWT
+- Crear, editar y eliminar tareas
+- Filtros por estado y prioridad
+- Rutas protegidas por autenticación
+- Diseño responsive
