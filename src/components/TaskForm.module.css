@@ -1,0 +1,28 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    margin-bottom: 1.5rem;
+}
+
+.button {
+    background: #6c63ff;
+    color: #fff;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    align-self: flex-end;
+}
+
+.button:hover {
+    background: #5a52d5;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
